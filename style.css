@@ -1,0 +1,44 @@
+body{
+  background:black;
+  color:white;
+  font-family:Arial;
+}
+
+form{
+  width:40%;
+  margin:50px;
+}
+
+input{
+  width:100%;
+  padding:8px;
+  background:black;
+  border:none;
+  border-bottom:1px solid white;
+  color:white;
+  outline:none;
+  margin-bottom:10px;
+}
+
+button{
+  padding:10px 40px;
+  border:none;
+  cursor:pointer;
+}
+
+.error{
+  color:red;
+  font-size:12px;
+}
+
+.success{
+  color:lightgreen;
+  margin-top:10px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  form{
+    width:80%;
+  }
+}
